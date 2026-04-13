@@ -1,0 +1,10 @@
+{
+  "AWSEBDockerrunVersion": "1",
+  "Image": {
+    "Name": "<YOUR_ECR_URI>/taskflow:latest",
+    "Update": "true"
+  },
+  "Ports": [
+    { "ContainerPort": 8080, "HostPort": 8080 }
+  ]
+}
